@@ -1,0 +1,22 @@
+{
+  "name": "Oxin Token List",
+  "timestamp": "2026-03-29T10:00:00Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "ipfs://bafkreibppuijktkbw75jrng6w5xbrvvh6w5ppd4msriiruibmpk25pndmi",
+  "keywords": ["oxin", "testnet", "layer1"],
+  "tokens": [
+    {
+      "chainId": 4456,
+      "address": "0x0000000000000000000000000000000000000000",
+      "name": "Oxin Coin",
+      "symbol": "OXIN",
+      "decimals": 18,
+      "logoURI": "ipfs://bafkreibppuijktkbw75jrng6w5xbrvvh6w5ppd4msriiruibmpk25pndmi"
+    }
+  ]
+}
